@@ -4,7 +4,7 @@ First, you will need to create a new user on the AccuWeather website: [AccuWeath
 
 ## Steps:  
 1. The following form will be presented. Just fill it in with your information and click on "Create New Account":  
-![](AccuWeather\1registrationScreen.png)  
+![](https://raw.githubusercontent.com/cmspooner/Weather-and-Forecast/master/docs/APIKeyInstructions/AccuWeather/1registrationScreen.png)  
 
 2. Check your email for the link to create your password. Follow the link in the email:  
 ![](AccuWeather\2registrationConfirmation.png)  
